@@ -4,11 +4,32 @@
 
 [← Portada](../README.md) · [Ficha técnica](TECHNICAL_OVERVIEW.md) · [Documentación](README.md)
 
-Revisión documental: **14 de noviembre de 2026**; cada campaña conserva su fecha. Cada resultado pertenece a su versión, plataforma y modalidad; no se suman campañas focales a una suite global ni se extrapola HOST a Android físico. Los registros completos permanecen privados.
+**Revisión documental del 17 de diciembre de 2026.** Cada campaña conserva su versión y su entorno. Las pruebas focalizadas pueden coincidir entre sí. Las cifras de distintas ejecuciones se presentan por separado.
+
+## 1.0.5+59 · Integración local
+
+| Qué se comprobó | Resultado observado |
+| --- | --- |
+| Catálogo definitivo | El lector recuperó 348 IDs en cada uno de los ocho idiomas. En total, 2.784 guías, 16.704 fichas y 66.816 explicaciones de movimientos. |
+| Significado de los textos | La primera revisión conjunta examinó directamente 464 pasajes y resolvió 45 incidencias en español y una sincronización en japonés. Los cambios de equipo posteriores tuvieron revisión propia. |
+| Interfaz en ocho idiomas | Se comprobaron 23.280 mensajes de interfaz en total y 1.293 entradas terminológicas por idioma. La revisión de 111 claves por idioma produjo 33 correcciones. |
+| Presentación | 19 capturas de prueba con ambos temas, ancho reducido y escalado hasta el 130 %. La galería pública conserva las imágenes anteriores. |
+| Persistencia en Windows Release | Tres sesiones con dos reinicios reales en un mismo perfil sintético. Se recuperaron la lectura de novedades, una nota y una copia personal. |
+| Pruebas Flutter | 165 pruebas distintas superadas en la revisión del parche. Tras reorganizar los equipos, la comprobación final superó 20 pruebas focalizadas. Análisis Dart focalizado limpio. |
+
+### Tres casos que se pueden contrastar
+
+1. **Notas desde Batalla.** Guardar a Venusaur con naturaleza Modesta, 12 SP en PS y 20 en Ataque Especial. Tras reiniciar y cargar la nota, el Ataque Especial volvió a mostrar 154 con esa configuración.
+2. **Idioma e identidad.** Cambiar de idioma con una ficha abierta y completar una carga anterior fuera de orden. Se corrigió una desincronización entre interfaz y glosario. En la revisión final se recorrieron las variantes A/B de Tatsugiri Curvada y la lectura en japonés.
+3. **Selección y copia.** Se comprobó la precarga de Charizard X B de Dobles en Entradas y Batalla, y la persistencia independiente de la copia personal. También se verificó que Abomasnow base mostrase la Abomasita equipada con el icono correcto.
+
+La lectura estructural abarca todas las ediciones. La revisión visual y semántica se hizo por muestras. El auditor general dejó avisos sobre datos canónicos, inventarios y categorías históricas. Los controles específicos de mensajes, términos y pantallas se completaron. Los ensayos de Windows no acreditan el funcionamiento de esta compilación en un teléfono Android.
+
+[Recorrido del producto](PROGRESS.md) · [Mediciones de Windows](PERFORMANCE.md)
 
 ## Revisión multilingüe del 14 de noviembre
 
-[Casos y matriz completa](SCENARIOS.md). Ocho idiomas, variante pt-PT, 64 capturas actuales (24 Android y 40 HOST), 16 variantes visuales adicionales, 88 pruebas de interacción/almacenamiento en ocho ejecuciones separadas y 10 regresiones focales para las dos correcciones de texto. Estas correcciones están propuestas para revisión y no publicadas en la app. Análisis de lib/test sin incidencias tras completar las dependencias del checkout de revisión. Los intentos previos se conservan. Ninguna cifra se añade a la suite global del 05/11.
+[Casos y matriz completa](SCENARIOS.md). Ocho idiomas, variante pt-PT, 64 capturas de 1.0.1 (24 Android y 40 HOST), 16 variantes visuales adicionales, 88 pruebas de interacción/almacenamiento en ocho ejecuciones separadas y 10 regresiones focales para las dos correcciones de texto. En la fecha de esta campaña, ambas correcciones estaban en revisión. Análisis de lib/test sin incidencias tras completar las dependencias del checkout de revisión. Los intentos previos se conservan. Ninguna cifra se añade a la suite global del 05/11.
 
 Batería compartida focal sobre la revisión publicada: **207 pases, 0 fallos, salida 0; 8 min 36 s**, 12 archivos. Incluye auditorías independientes de Versus, contrato mínimo y ciclo de vida de 1HITKO, selectores/destinos de Batalla, notas, filtros, inicio de turno, Entradas, SQLite de Histórico y EV Lab/Modo Maestro. No es una suite global ni repite cada caso en ocho idiomas. Las fórmulas no cambiaron en la propuesta de textos.
 
@@ -42,7 +63,7 @@ Las últimas tres campañas ya constaban en el escaparate de septiembre. El resu
 
 ## Comprobaciones pendientes
 
-Prueba física de la entrega actual, audio prolongado con cambios de foco/llamadas/Bluetooth, ejecución con páginas de 16 KiB y seguimiento del almacén histórico incompatible. No hay un benchmark reciente de arranque o escritura para 1.0.1; el [estudio de rendimiento](PERFORMANCE.md) es histórico y de emulador.
+La prueba física de la compilación final en Android queda fuera de esta campaña. El audio prolongado, las páginas de 16 KiB y el almacén histórico incompatible conservan el estado de su revisión anterior. El [estudio de rendimiento](PERFORMANCE.md) distingue el emulador Android de Windows Release.
 
 Play Console no se ha inspeccionado: canal efectivo, acceso de testers, códigos usados y certificado de subida registrado necesitan evidencia allí. Esto se refiere a los detalles de entrega; la ficha pública se comprobó de forma independiente el 14/11/2026, como se recoge a continuación.
 

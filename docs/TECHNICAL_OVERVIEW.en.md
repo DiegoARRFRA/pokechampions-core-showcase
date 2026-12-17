@@ -109,6 +109,7 @@ The database combines queryable columns and JSON documents: **11 tables, four ex
 
 | Tool | Input and result | Data used |
 | --- | --- | --- |
+| [MegaTeams](ENGINEERING.en.md) | Variant selection, guide reading and editable copies. | M-D index, shared lineup and compressed text by team and language. |
 | Teams | Member configuration and team saving. | Scoped entities reusable for analysis. |
 | Versus and Master Mode | Battle scenario, damage and comparison. | Local rules and catalogues. |
 | EV Lab | Attack and defender, investment and survival options. | Shared calculation components. |

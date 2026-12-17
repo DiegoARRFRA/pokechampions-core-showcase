@@ -6,6 +6,32 @@
 
 [← Portada](../README.md) · [Ficha técnica](TECHNICAL_OVERVIEW.md) · [Documentación](README.md)
 
+## Abrir una ficha entre 2.784 ediciones de equipo
+
+El catálogo contiene 348 propuestas en ocho idiomas. La configuración de un equipo es común a todos ellos. Si el usuario está leyendo una ficha en japonés y pasa a español, debe conservar la misma variante y el mismo integrante sin cargar el resto del catálogo.
+
+```mermaid
+flowchart TD
+    A["Índice por modalidad, Mega y variante"] --> B["ID de propuesta"]
+    B --> C["Configuración común del sexteto"]
+    B --> D["Texto comprimido por ID e idioma"]
+    C --> E{"¿Coinciden ID, variante e idioma solicitado?"}
+    D --> E
+    E -->|Sí| F["Guía y ficha seleccionada"]
+    E -->|No| G["Error de lectura y reintento"]
+    F --> H["Copia personal editable en SQLite"]
+```
+
+El lector pide solo los recursos necesarios y limita la caché. Si la carga japonesa termina tarde, su resultado no puede reemplazar la ficha española activa. Un recurso ausente o de otra variante permite reintentar la lectura, sin mostrar texto de otro idioma.
+
+En la primera integración se pasó de **117.272.539 bytes** de material editorial a **21.494.537 bytes** de recursos derivados. El índice inicial ocupó **191.625 bytes**. Son medidas de ese catálogo, independientes del tamaño de la aplicación instalada. [Mediciones y entorno](PERFORMANCE.md).
+
+## Reutilizar explicaciones sin cambiar su sentido
+
+Compartir el efecto de un movimiento es distinto de explicar por qué conviene usarlo. La traducción inicial de 390 efectos cubrió 14.616 apariciones por idioma. Para reutilizar un consejo también se cotejaron el actor, el objetivo, los aliados, la forma, la modalidad y las condiciones. Por ejemplo, al cambiar un compañero puede seguir siendo correcta la descripción de Refuerzo y quedar obsoleto el consejo sobre a quién dirigirlo.
+
+Las referencias entre las variantes A y B se revisaron incluso cuando solo se modificó uno de los equipos. El catálogo anterior se mantuvo activo hasta comprobar las ocho ediciones completas con el lector. [Resultados de la revisión](PROGRESS.md).
+
 ## Reglas compartidas entre herramientas
 
 Versus, EV Lab y 1HITKO necesitan resolver mecánicas comunes: habilidades, objetos y condiciones de combate. Las peticiones tipadas y los componentes de dominio compartidos evitan que cada pantalla interprete esas reglas por su cuenta.

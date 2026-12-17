@@ -6,6 +6,8 @@
 
 [← Portada](../README.md) · [Ficha técnica](TECHNICAL_OVERVIEW.md) · [Base de datos](DATABASE.md) · [Documentación](README.md)
 
+Para la integración de MegaTeams en 1.0.5, consulta el [diagrama de lectura por equipo e idioma](ENGINEERING.md).
+
 Contrastado con 1.0.1/46 el 5 de noviembre de 2026. Se describen responsabilidades existentes; esta actualización del escaparate no cambia la arquitectura de la app.
 
 ## Organización

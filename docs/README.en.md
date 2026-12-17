@@ -6,7 +6,7 @@
 
 [← Overview](../README.en.md)
 
-Portfolio updated on 14 November 2026. Screenshots and multilingual cases were renewed on 14 November for 1.0.1/46; historical technical results retain their original dates. Start with Features for product scope, Gallery for current emulator/HOST captures and historical videos, and Validation for dated evidence and limits.
+**17 December 2026** · [From the first public release to MegaTeams](PROGRESS.en.md). Start with Delphox for an example of a team guide. For the engineering side, see [on-demand loading](ENGINEERING.en.md) and [Windows checks](VALIDATION.en.md). The screenshots and multilingual matrix cover 1.0.1/46.
 
 ## Portfolio languages
 
@@ -27,6 +27,7 @@ The overview and gallery are translated into the application's eight languages. 
 
 | Document | Español | English | Contents |
 | --- | --- | --- | --- |
+| Milestones | [ES](PROGRESS.md) | [EN](PROGRESS.en.md) | MegaTeams and changes from 1.0.1 to local build 1.0.5. |
 | Overview | [ES](../README.md) | [EN](../README.en.md) | Application, technologies and author. |
 | Features | [ES](FEATURES.md) | [EN](FEATURES.en.md) | Preparation, analysis and record-keeping tools. |
 | Gallery | [ES](GALLERY.md) | [EN](GALLERY.en.md) | Screenshots and videos by feature. |
@@ -43,13 +44,13 @@ The overview and gallery are translated into the application's eight languages. 
 
 ## Quality
 
-[Multilingual review and reproducible matrix](SCENARIOS.en.md): 64 new images, evidence modalities, defects and limits.
+[Multilingual review and reproducible matrix](SCENARIOS.en.md): 64 images from 1.0.1, evidence modalities, defects and limits.
 
 
 | Document | Español | English | Contents |
 | --- | --- | --- | --- |
 | Validation & QA | [ES](VALIDATION.md) | [EN](VALIDATION.en.md) | Test results and coverage by campaign. |
-| Performance | [ES](PERFORMANCE.md) | [EN](PERFORMANCE.en.md) | Startup profiling and emulator measurements. |
+| Performance | [ES](PERFORMANCE.md) | [EN](PERFORMANCE.en.md) | Windows Release measurements and historical Android emulator profiling. |
 | Data & Accuracy | [ES](DATA_AND_ACCURACY.md) | [EN](DATA_AND_ACCURACY.en.md) | Sources, regulation and catalogue preparation. |
 
 ## Repository

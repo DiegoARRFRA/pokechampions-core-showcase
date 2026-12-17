@@ -18,9 +18,19 @@ Desenvolvida por **[Diego de Arriba](https://github.com/DiegoARRFRA)** · **Raku
 
 > A galeria também está disponível em português. Os documentos técnicos detalhados estão em espanhol e inglês; as restantes ligações à documentação nesta página abrem a versão inglesa.
 
-## Um olhar sobre a aplicação
+## MegaTeams · Duas estratégias para a mesma Mega Evolução · 1.0.5
 
-Início, um cálculo real no Versus e filtros de movimentos. Novas capturas de **14 de novembro de 2026**, versão **1.0.1**, com interface em **português de Portugal**. A galeria identifica o ambiente de cada imagem. Seleciona uma imagem para a ampliar.
+Compara as variantes A e B. Cada guia explica com que Pokémon deves começar, quem convém guardar na reserva e quando mudar de estratégia. Guarda uma cópia para experimentar outra distribuição de pontos sem alterar o original.
+
+**348 equipas do regulamento M-D** · 172 para combates individuais e 176 para combates em dupla. Cada idioma inclui **2 088 fichas** e **8 352 explicações de movimentos**.
+
+**Na versão local 1.0.5** também podes filtrar 314 configurações distintas do Smogon e do Showdown por forma, consultar 343 equipas de 33 torneios e guardar notas a partir de Batalha. O aviso mantém-se visível até marcares as novidades como lidas.
+
+[Exemplo e novidades desde a versão 1.0.1 (EN)](docs/PROGRESS.en.md) · [Testes no Windows (EN)](docs/VALIDATION.en.md)
+
+## Capturas da versão 1.0.1
+
+Início, um cálculo real no Versus e filtros de movimentos. Capturas de **14 de novembro de 2026**, versão **1.0.1**, com interface em **português de Portugal**. A galeria identifica o ambiente de cada imagem. Seleciona uma imagem para a ampliar.
 
 <p>
 <a href="media/screenshots/pt/home.webp"><img src="media/screenshots/pt/home.webp" width="220" alt="Início · Android emulator · Logótipo atual e ferramentas no tema escuro."></a>
@@ -29,7 +39,6 @@ Início, um cálculo real no Versus e filtros de movimentos. Novas capturas de *
 </p>
 
 [Ver as oito capturas e as demonstrações históricas](docs/GALLERY.pt.md). A galeria distingue as capturas do emulador, as renderizações HOST e os vídeos anteriores.
-
 
 [Revisão multilingue e casos reproduzíveis — inglês](docs/SCENARIOS.en.md)
 
@@ -47,12 +56,12 @@ Início, um cálculo real no Versus e filtros de movimentos. Novas capturas de *
 | **Versus e EV Lab** | Calcular intervalos de dano, utilizações necessárias para um KO e distribuições defensivas para sobreviver; explorar condições com o Modo Mestre. |
 | **1HITKO** | Procurar candidatos a KO no cenário configurado, com progresso, cancelamento e Modo Mestre defensivo. |
 | **Equipas e notas** | Criar equipas, consultar a cobertura defensiva e reutilizar configurações guardadas com habilidade, natureza e SP. |
-| **Torneios e biblioteca** | Explorar equipas por regulamento e data, configurações Smogon, STATS, movimentos aprendidos e Pokémon que os podem aprender, com filtros combináveis. |
+| **Torneios e biblioteca** | Explorar equipas por regulamento e data, configurações do Smogon e do Showdown, STATS, movimentos aprendidos e Pokémon que os podem aprender, com filtros combináveis. |
 | **Treino de leads e histórico** | Praticar a escolha dos Pokémon iniciais e registar manualmente partidas, adversários e aprendizagens. |
 
 Batalha analisa cenários; **não simula uma batalha completa**. Um KO garantido depende do dano mínimo e das condições configuradas, supondo que o movimento acerta. [Âmbito e limites — inglês](docs/FEATURES.en.md).
 
-Esta revisão destaca as notas agrupadas por Pokémon, o carregamento de configurações entre ferramentas, os filtros por categoria de movimento, o catálogo atualizado e os ícones atuais. Continuam disponíveis oito idiomas: espanhol, inglês, francês, alemão, italiano, português, japonês e coreano. Mantêm-se também os temas claro, escuro e do sistema e o áudio opcional, incluindo **Tribute to Anime** e **Jojo´s rute**.
+Podes escolher o tema claro, escuro ou do sistema. O áudio é opcional e o volume é ajustável.
 
 ## Disponibilidade e privacidade
 
@@ -96,8 +105,8 @@ Abre uma issue com a versão, o dispositivo, os passos e o resultado esperado. P
 
 Flutter/Dart, organização por funcionalidades e camadas, contratos tipados e injeção pelo construtor. Drift e SQLite guardam os dados locais em **11 tabelas**, com transações, verificações de revisão e integridade das migrações. As regras de cálculo são partilhadas entre ferramentas; as tarefas de pesquisa e armazenamento têm ciclos de vida separados.
 
-**13 706 testes HOST aprovados, 0 falhas e 17 testes opcionais ignorados**, na execução global sequencial de **5 de novembro de 2026**. As verificações específicas, a atualização no emulador e os testes históricos em dispositivos físicos estão documentados separadamente; este total não certifica todos os dispositivos.
+**Versão local 1.0.5 · Windows Release.** O MegaTeams carrega os guias por equipa e idioma. O leitor verificou as 2 784 edições. Os testes de persistência usaram um perfil isolado e dois reinícios reais. Os resultados de Android estão documentados em separado.
 
-Documentação técnica em inglês: [Validação e limites](docs/VALIDATION.en.md) · [Arquitetura](docs/ARCHITECTURE.en.md) · [Base de dados](docs/DATABASE.en.md) · [Decisões de engenharia](docs/ENGINEERING.en.md) · [Desempenho histórico](docs/PERFORMANCE.en.md) · [Trabalho pendente](docs/ROADMAP.en.md).
+Documentação técnica em inglês: [Validação e limites](docs/VALIDATION.en.md) · [Arquitetura](docs/ARCHITECTURE.en.md) · [Base de dados](docs/DATABASE.en.md) · [Decisões de engenharia](docs/ENGINEERING.en.md) · [Desempenho por plataforma](docs/PERFORMANCE.en.md) · [Trabalho pendente](docs/ROADMAP.en.md).
 
 PokeChampions Core é um projeto de fãs não oficial, sem afiliação à Nintendo, Creatures, GAME FREAK ou The Pokémon Company. As marcas e os recursos Pokémon pertencem aos respetivos titulares. [Avisos e atribuições — inglês](NOTICE.en.md).

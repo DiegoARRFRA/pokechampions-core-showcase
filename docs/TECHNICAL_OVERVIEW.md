@@ -109,6 +109,7 @@ La base de datos combina columnas consultables con documentos JSON: **11 tablas,
 
 | Herramienta | Entrada y resultado | Datos utilizados |
 | --- | --- | --- |
+| [MegaTeams](ENGINEERING.md) | Selección de una variante, lectura de guía y copia editable. | Índice M-D, sexteto común y texto comprimido por propuesta e idioma. |
 | Equipos | Configuración de integrantes y guardado del equipo. | Entidades por ámbito, reutilizables en análisis. |
 | Versus y Modo Maestro | Escenario de combate, daño y comparación. | Reglas y catálogos locales. |
 | EV Lab | Ataque y defensor, opciones de inversión y supervivencia. | Componentes de cálculo compartidos. |

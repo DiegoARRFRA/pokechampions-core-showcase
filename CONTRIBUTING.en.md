@@ -42,9 +42,9 @@ From the repository root, with PowerShell 5.1 or later, run [the verification ut
 powershell -NoProfile -ExecutionPolicy Bypass -File tools/verify-showcase.ps1
 ```
 
-The default check requires all **23 media files**: eight screenshots, one transparent logo, seven thumbnails and seven historical MP4s. It inspects local Markdown/HTML links and heading anchors, reciprocal overview/gallery selectors, image alt text, the expected inventory, sizes and SHA-256. It uses locally installed `ffprobe` and `ffmpeg` for dimensions, duration, frame counts, audio absence and complete decoding. It does not install software, access the network or modify files.
+The default check requires all **87 media files**, including 64 screenshots in eight languages, eight historical screenshots, one transparent logo, seven thumbnails and seven historical MP4s. It inspects local Markdown/HTML links and heading anchors, reciprocal overview/gallery selectors, image alt text, the expected inventory, sizes and SHA-256. It uses locally installed `ffprobe` and `ffmpeg` for dimensions, duration, frame counts, audio absence and complete decoding. It does not install software, access the network or modify files.
 
-For text work without media, use `-DocumentsOnly`: it explicitly excludes links to the 23 expected binaries. That mode does not validate media or authorise integration; other missing targets still fail. Neither mode verifies external URLs, renders GitHub, proves provenance or replaces private-information review.
+For text work without media, use `-DocumentsOnly`: it explicitly excludes links to the 87 expected binaries. That mode does not validate media or authorise integration; other missing targets still fail. Neither mode verifies external URLs, renders GitHub, proves provenance or replaces private-information review.
 
 Before integration, run the full check, inspect overviews and galleries on GitHub, compare any supplied package manifest and review the diff. Also inspect each document pair's selector and equivalence: automated selector checks cover every Markdown pair. Do not change hashes to conceal discrepancies; keep incomplete media work in draft.
 
@@ -54,8 +54,8 @@ A visual refresh can legitimately change hashes when replacing videos or stills:
 
 `-IntegrityOnly` checks all local links, language pairs and every media file against the fixed manifest (size and SHA-256), without requiring FFmpeg. It does not decode media or certify rendering. Use this mode only with a package whose exact bytes have already passed media decoding checks. The default mode still performs full decoding with local `ffmpeg` and `ffprobe`. Do not confuse this mode with `-DocumentsOnly`, which excludes the expected binary targets.
 
-The current structure limits the gallery to eight main screenshots, uses three on the overview plus the logo, and links lightweight thumbnails to historical videos. The verifier also rejects common application binaries, databases, source files and signing material. This denylist does not replace manual review for secrets, personal information or misleading claims.
+The current structure limits the gallery to eight main screenshots per language, uses three on the overview plus the logo, and links lightweight thumbnails to historical videos. The verifier also rejects common application binaries, databases, source files and signing material. This denylist does not replace manual review for secrets, personal information or misleading claims.
 
 ## Automated checks
 
-GitHub Actions runs the full validator on each pull request and update to the main branch: documents, navigation across eight languages and all 23 media files. It uses read permissions, without persistent credentials or secrets. Content and translation review remain manual.
+GitHub Actions runs the full validator on each pull request and update to the main branch: documents, navigation across eight languages and all 87 media files. It uses read permissions, without persistent credentials or secrets. Content and translation review remain manual.

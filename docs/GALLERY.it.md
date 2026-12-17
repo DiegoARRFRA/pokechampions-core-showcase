@@ -1,10 +1,10 @@
 <p align="center"><a href="GALLERY.md">Español</a> · <a href="GALLERY.en.md">English</a> · <a href="GALLERY.fr.md">Français</a> · <a href="GALLERY.de.md">Deutsch</a> · <strong>Italiano</strong> · <a href="GALLERY.pt.md">Português</a> · <a href="GALLERY.ja.md">日本語</a> · <a href="GALLERY.ko.md">한국어</a></p>
 
-# PokeChampions Core · Galleria
+# PokeChampions Core · Galleria · 1.0.1
 
-[← Presentazione](../README.it.md) · [Funzionalità — inglese](FEATURES.en.md) · [Documentazione — inglese](README.en.md)
+[← Presentazione](../README.it.md) · [Funzionalità — inglese](FEATURES.en.md) · [Documentazione — inglese](README.en.md) · [Versione locale 1.0.5 · Novità (EN)](PROGRESS.en.md)
 
-Otto nuove immagini del **14 novembre 2026**, versione **1.0.1**, con interfaccia in **italiano**. **HOST** indica veri widget Flutter renderizzati su Windows con i cataloghi e il motore di questa versione e dati sintetici isolati. **Emulatore Android** indica la release 1.0.1/46 su API 36 x86_64. Ogni didascalia e il manifesto precisano l’origine; nessuna immagine proviene da un telefono fisico.
+Otto immagini del **14 novembre 2026**, versione **1.0.1**, con interfaccia in **italiano**. **HOST** indica veri widget Flutter renderizzati su Windows con i cataloghi e il motore di questa versione e dati sintetici isolati. **Emulatore Android** indica la release 1.0.1/46 su API 36 x86_64. Ogni didascalia e il manifesto precisano l’origine; nessuna immagine proviene da un telefono fisico.
 
 Gli stessi Pokémon e configurazioni sono usati nelle otto lingue. Sono applicati solo il ritaglio delle barre di sistema quando necessario, la riduzione proporzionale e la compressione WebP. Nessuna interfaccia generata o traduzione dei pixel. [Casi e limiti — inglese](SCENARIOS.en.md) · [Provenienza — inglese](../media/README.en.md).
 

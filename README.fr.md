@@ -18,9 +18,19 @@ Développée par **[Diego de Arriba](https://github.com/DiegoARRFRA)** · **Raku
 
 > La galerie est également disponible en français. Les documents techniques détaillés sont en espagnol et en anglais ; les autres liens de documentation de cette page ouvrent la version anglaise.
 
-## Un aperçu de l’application
+## MegaTeams · Deux stratégies pour une même Méga-Évolution · 1.0.5
 
-Accueil, calcul réel dans Versus et filtres de capacités. Nouvelles captures du **14 novembre 2026**, version **1.0.1**, avec l’interface en **français**. La galerie précise l’environnement de chaque image. Sélectionnez une image pour l’agrandir.
+Comparez les variantes A et B. Chaque guide explique comment débuter le combat, quel Pokémon garder en réserve et quand changer de stratégie. Enregistrez une copie pour tester une autre répartition des points tout en conservant l’original.
+
+**348 équipes du règlement M-D** · 172 en Combat Solo et 176 en Combat Duo. Chaque langue propose **2 088 fiches** et **8 352 explications de capacités**.
+
+**La version locale 1.0.5** permet aussi de filtrer 314 configurations distinctes de Smogon et de Showdown par forme, de consulter 343 équipes issues de 33 tournois et de prendre des notes depuis Combat. Le badge reste visible tant que vous n’avez pas marqué les nouveautés comme lues.
+
+[Exemple et nouveautés depuis la 1.0.1 (EN)](docs/PROGRESS.en.md) · [Tests sous Windows (EN)](docs/VALIDATION.en.md)
+
+## Captures de la version 1.0.1
+
+Accueil, calcul réel dans Versus et filtres de capacités. Captures du **14 novembre 2026**, version **1.0.1**, avec l’interface en **français**. La galerie précise l’environnement de chaque image. Sélectionnez une image pour l’agrandir.
 
 <p>
 <a href="media/screenshots/fr/home.webp"><img src="media/screenshots/fr/home.webp" width="220" alt="Accueil · Android emulator · Logo actuel et outils dans le thème sombre."></a>
@@ -29,7 +39,6 @@ Accueil, calcul réel dans Versus et filtres de capacités. Nouvelles captures d
 </p>
 
 [Voir les huit captures et les démonstrations historiques](docs/GALLERY.fr.md). La galerie distingue les captures de l’émulateur, les rendus HOST et les vidéos antérieures.
-
 
 [Revue multilingue et cas reproductibles — anglais](docs/SCENARIOS.en.md)
 
@@ -47,12 +56,12 @@ Accueil, calcul réel dans Versus et filtres de capacités. Nouvelles captures d
 | **Versus et EV Lab** | Calculer les plages de dégâts, le nombre d’utilisations nécessaires pour un K.O. et les répartitions défensives permettant de survivre ; explorer les conditions avec le mode Maître. |
 | **1HITKO** | Rechercher des candidats capables d’infliger un K.O. selon le scénario configuré, avec suivi de progression, annulation et mode Maître défensif. |
 | **Équipes et notes** | Créer des équipes, consulter leur couverture défensive et réutiliser des configurations enregistrées avec talent, nature et SP. |
-| **Tournois et bibliothèque** | Explorer les équipes par règlement et date, les configurations Smogon, les STATS, les capacités apprises et les Pokémon pouvant les apprendre, avec des filtres combinables. |
+| **Tournois et bibliothèque** | Explorer les équipes par règlement et date, les configurations Smogon et Showdown, les STATS, les capacités apprises et les Pokémon pouvant les apprendre, avec des filtres combinables. |
 | **Entraînement aux leads et historique** | S’entraîner au choix des Pokémon de départ et consigner manuellement les parties, adversaires et enseignements. |
 
 Combat analyse des scénarios ; **il ne simule pas un combat complet**. Un K.O. garanti dépend des dégâts minimaux et des conditions configurées, en supposant que la capacité touche. [Portée et limites — anglais](docs/FEATURES.en.md).
 
-Cette révision met en avant les notes regroupées par Pokémon, le chargement de configurations entre outils, les filtres par catégorie de capacité, le catalogue mis à jour et les icônes actuelles. Huit langues restent disponibles : espagnol, anglais, français, allemand, italien, portugais, japonais et coréen. Les thèmes clair, sombre et système ainsi que l’audio facultatif sont également disponibles, notamment **Tribute to Anime** et **Jojo´s rute**.
+Choisissez le thème clair, sombre ou celui du système. Le son est facultatif et son volume est réglable.
 
 ## Disponibilité et confidentialité
 
@@ -96,8 +105,8 @@ Ouvrez une issue avec la version, l’appareil, les étapes et le résultat atte
 
 Flutter/Dart, organisation par fonctionnalités et par couches, contrats typés et injection par constructeur. Drift et SQLite stockent les données locales dans **11 tables**, avec transactions, contrôles de révision et intégrité des migrations. Les règles de calcul sont partagées entre les outils ; les tâches de recherche et de stockage ont des cycles de vie distincts.
 
-**13 706 tests HOST réussis, 0 échec et 17 tests facultatifs ignorés**, lors de l’exécution globale séquentielle du **5 novembre 2026**. Les vérifications ciblées, la mise à jour dans l’émulateur et les essais historiques sur appareils physiques sont documentés séparément ; ce total ne certifie pas tous les appareils.
+**Version locale 1.0.5 · Windows Release.** MegaTeams charge les guides par équipe et par langue. Le lecteur a vérifié les 2 784 éditions. Les tests de persistance ont utilisé un profil isolé et deux redémarrages réels. Les résultats Android sont présentés séparément.
 
-Documentation technique en anglais : [Validation et limites](docs/VALIDATION.en.md) · [Architecture](docs/ARCHITECTURE.en.md) · [Base de données](docs/DATABASE.en.md) · [Choix d’ingénierie](docs/ENGINEERING.en.md) · [Performances historiques](docs/PERFORMANCE.en.md) · [Travaux restants](docs/ROADMAP.en.md).
+Documentation technique en anglais : [Validation et limites](docs/VALIDATION.en.md) · [Architecture](docs/ARCHITECTURE.en.md) · [Base de données](docs/DATABASE.en.md) · [Choix d’ingénierie](docs/ENGINEERING.en.md) · [Performances par plateforme](docs/PERFORMANCE.en.md) · [Travaux restants](docs/ROADMAP.en.md).
 
 PokeChampions Core est un projet de fan non officiel, sans affiliation avec Nintendo, Creatures, GAME FREAK ou The Pokémon Company. Les marques et ressources Pokémon appartiennent à leurs titulaires respectifs. [Mentions et attributions — anglais](NOTICE.en.md).
