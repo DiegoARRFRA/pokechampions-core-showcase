@@ -6,6 +6,8 @@
 
 [← Overview](../README.en.md) · [Technical overview](TECHNICAL_OVERVIEW.en.md) · [Database](DATABASE.en.md) · [Documentation](README.en.md)
 
+For the MegaTeams integration in 1.0.5, see the [team and language lookup diagram](ENGINEERING.en.md).
+
 Verified against 1.0.1/46 on 5 November 2026. The documentation describes existing responsibilities; this showcase refresh changes no application architecture.
 
 ## Organisation

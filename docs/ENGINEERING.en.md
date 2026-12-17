@@ -6,6 +6,32 @@
 
 [← Overview](../README.en.md) · [Technical overview](TECHNICAL_OVERVIEW.en.md) · [Documentation](README.en.md)
 
+## Opening one profile across 2,784 team editions
+
+The catalogue holds 348 teams in eight languages. All languages share the same team configuration. Switching an open profile from Japanese to Spanish should preserve the variant and member without loading the rest of the catalogue.
+
+```mermaid
+flowchart TD
+    A["Index by format, Mega and variant"] --> B["Team ID"]
+    B --> C["Shared six-member configuration"]
+    B --> D["Compressed text by ID and language"]
+    C --> E{"Do the team ID, variant and requested language match?"}
+    D --> E
+    E -->|Yes| F["Guide and selected profile"]
+    E -->|No| G["Read error and retry"]
+    F --> H["Editable personal copy in SQLite"]
+```
+
+The reader requests only the resources it needs and bounds its cache. A late Japanese response cannot replace the active Spanish profile. A missing resource or a mismatched variant allows a retry without displaying text in another language.
+
+The first integration reduced **117,272,539 bytes** of editorial material to **21,494,537 bytes** of packaged resources. The initial index occupied **191,625 bytes**. These measurements describe that catalogue only. Installed app size is a separate metric. [Measurements and environment](PERFORMANCE.en.md).
+
+## Reusing explanations without changing their meaning
+
+A move’s effect can stay the same while its tactical use changes. Translating 390 shared effects covered 14,616 occurrences per language in the original dataset. Reusing advice also required matching the actor, target, allies, form, format and conditions. For instance, replacing a teammate may leave the description of Helping Hand accurate while invalidating the advice on whom to target.
+
+Cross-references between A and B were reviewed even when only one team changed. The previous catalogue stayed active until the reader verified all eight complete editions. [Review results](PROGRESS.en.md).
+
 ## Shared rules across tools
 
 Versus, EV Lab and 1HITKO resolve common mechanics: abilities, items and battle conditions. Typed requests and shared domain components prevent each screen from interpreting those rules independently.

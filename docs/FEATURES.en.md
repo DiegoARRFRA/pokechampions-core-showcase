@@ -4,7 +4,19 @@
 
 [← Overview](../README.en.md) · [Gallery](GALLERY.en.md) · [Index](README.en.md)
 
-Verified on **5 November 2026**, against **1.0.1 (internal Android code 46)**. Spanish tool names in screenshots are explained below; SP is the stat-point system displayed by the application.
+**User guide · Local 1.0.5 build.** See the [version history](PROGRESS.en.md) to relate these features to the 1.0.1 screenshots. SP are the points distributed across stats.
+
+## MegaTeams
+
+In **My Teams → MegaTeams**, choose Singles or Doubles and search for the target Mega. Compare the strategies in each A/B pair, inspect the lineup, expand the guide and open the six member profiles. Search distinguishes X, Y and Z forms where applicable. Each profile explains how to use all four moves on that team.
+
+| Entry point | M-D teams | Use |
+| --- | ---: | --- |
+| My Teams | 348 | Browse a team and save an editable copy. |
+| Battle and Lead Trainer | 176 | Load Doubles teams and choose members. |
+| Versus and 1HITKO | 348 | Select a member for a calculation. |
+
+Switching languages with a profile open keeps the same team, variant and member. Catalogue updates preserve personal teams.
 
 ## Battle
 
@@ -13,6 +25,8 @@ Prepare a doubles scenario with up to two members per side and analyse speed, en
 Load members from saved teams, tournament teams or notes. Select one or two members: an explicitly chosen slot takes priority, the only free slot is used directly, and alternative destinations or replacements require a destination choice. Loading a configuration does not replace the remaining team.
 
 Temporarily adjust SP and nature to compare scenarios without rewriting the saved source.
+
+In the stat editor, save a new note or explicitly select one to update. Loading a note asks for confirmation before replacing an edited draft. Applying a temporary change keeps the slot, current HP and manual weather. Cancelling leaves the battle scenario intact.
 
 ## Versus
 
@@ -38,9 +52,13 @@ Create teams, configure members and save ability, item, nature, SP and moves. Ad
 
 Filter the team library by regulation, tournament and date, select multiple tournaments and sort results. Regulation belongs to the historical event: an older competition is not assigned today's regulation because of its viewing date. Unconfirmed regulation is shown as unknown.
 
-The packaged catalogue dated **4 November 2026 contains 730 teams from 19 tournaments**. Selection uses **places 1–32 per event and official category**, not the first 32 file entries or 32 across a whole tournament. Published rank ranges qualify when their upper bound does not exceed 32; missing positions and data are not inferred.
+The local build includes **343 teams from 33 tournaments**. See [selection criteria and missing data](DATA_AND_ACCURACY.en.md) for M-B, M-C and M-D.
 
-**Smogon Strategies** builds and tournament teams retain their provenance. They are snapshots shipped with the app, not live queries or automatic synchronisation with Smogon, Victory Road or organisers. [Data and accuracy](DATA_AND_ACCURACY.en.md).
+Choose Smogon or Showdown when importing builds. Both cards use the recommended builds icon. The selector respects the current Pokémon and form, even when a previous search returns late. If there are no compatible sets, the list stays empty. Search by name, sort in either direction and filter by Singles or Doubles. An information icon explains why sets with an unconfirmed format appear under both filters.
+
+## What's new
+
+The Updates screen has seven pages. Browsing them all leaves the badge in place. Marking the news as read clears it, even after restarting or switching languages. The pulse pauses outside Home or in the background. Reduced motion keeps the indicator still. The information tab retains the calendar, regulation and Google Play link.
 
 ## Pokémon Notes
 

@@ -18,9 +18,19 @@ Sviluppata da **[Diego de Arriba](https://github.com/DiegoARRFRA)** · **RakullD
 
 > Anche la galleria è disponibile in italiano. I documenti tecnici dettagliati sono in spagnolo e inglese; gli altri link alla documentazione di questa pagina aprono la versione inglese.
 
-## Uno sguardo all’app
+## MegaTeams · Due strategie per la stessa megaevoluzione · 1.0.5
 
-Home, un calcolo reale in Versus e filtri delle mosse. Nuove immagini del **14 novembre 2026**, versione **1.0.1**, con interfaccia in **italiano**. La galleria indica l’ambiente di ogni immagine. Seleziona un’immagine per ingrandirla.
+Confronta le varianti A e B. Ogni guida spiega con chi iniziare la lotta, chi tenere in riserva e quando cambiare strategia. Salva una copia per provare una distribuzione dei punti diversa senza modificare l’originale.
+
+**348 squadre del regolamento M-D** · 172 per le Lotte in Singolo e 176 per le Lotte in Doppio. Ogni lingua include **2.088 schede** e **8.352 spiegazioni delle mosse**.
+
+**Nella versione locale 1.0.5** puoi anche filtrare 314 configurazioni distinte di Smogon e Showdown per forma, consultare 343 squadre di 33 tornei e salvare note da Lotta. Il contrassegno delle novità rimane visibile finché non le segni come lette.
+
+[Esempio e novità dalla 1.0.1 (EN)](docs/PROGRESS.en.md) · [Test su Windows (EN)](docs/VALIDATION.en.md)
+
+## Immagini della versione 1.0.1
+
+Home, un calcolo reale in Versus e filtri delle mosse. Immagini del **14 novembre 2026**, versione **1.0.1**, con interfaccia in **italiano**. La galleria indica l’ambiente di ogni immagine. Seleziona un’immagine per ingrandirla.
 
 <p>
 <a href="media/screenshots/it/home.webp"><img src="media/screenshots/it/home.webp" width="220" alt="Schermata iniziale · Android emulator · Logo attuale e strumenti nel tema scuro."></a>
@@ -29,7 +39,6 @@ Home, un calcolo reale in Versus e filtri delle mosse. Nuove immagini del **14 n
 </p>
 
 [Visualizza tutti gli otto screenshot e le demo storiche](docs/GALLERY.it.md). La galleria distingue le acquisizioni dall’emulatore, i rendering HOST e i video precedenti.
-
 
 [Verifica multilingue e casi riproducibili — inglese](docs/SCENARIOS.en.md)
 
@@ -47,12 +56,12 @@ Home, un calcolo reale in Versus e filtri delle mosse. Nuove immagini del **14 n
 | **Versus ed EV Lab** | Calcolare intervalli di danno, utilizzi necessari per un K.O. e distribuzioni difensive per sopravvivere; esplorare le condizioni con la modalità Maestro. |
 | **1HITKO** | Cercare candidati al K.O. nello scenario configurato, con avanzamento, annullamento e modalità Maestro difensiva. |
 | **Squadre e note** | Creare squadre, consultarne la copertura difensiva e riutilizzare configurazioni salvate con abilità, natura e SP. |
-| **Tornei e biblioteca** | Esplorare squadre per regolamento e data, configurazioni Smogon, STATS, mosse apprendibili e Pokémon che le imparano, con filtri combinabili. |
+| **Tornei e biblioteca** | Esplorare squadre per regolamento e data, configurazioni di Smogon e Showdown, STATS, mosse apprendibili e Pokémon che le imparano, con filtri combinabili. |
 | **Allenamento dei lead e cronologia** | Esercitarsi nella scelta dei Pokémon iniziali e registrare manualmente partite, avversari e lezioni apprese. |
 
 Lotta analizza scenari; **non simula una lotta completa**. Un K.O. garantito dipende dal danno minimo e dalle condizioni configurate, supponendo che la mossa vada a segno. [Ambito e limiti — inglese](docs/FEATURES.en.md).
 
-Questa revisione mette in evidenza le note raggruppate per Pokémon, il caricamento di configurazioni tra strumenti, i filtri per categoria di mossa, il catalogo aggiornato e le icone attuali. Restano disponibili otto lingue: spagnolo, inglese, francese, tedesco, italiano, portoghese, giapponese e coreano. Sono inoltre disponibili i temi chiaro, scuro e di sistema e l’audio facoltativo, inclusi **Tribute to Anime** e **Jojo´s rute**.
+Puoi scegliere il tema chiaro, scuro o di sistema. L’audio è facoltativo e il volume è regolabile.
 
 ## Disponibilità e privacy
 
@@ -96,8 +105,8 @@ Apri una issue con versione, dispositivo, passaggi e risultato atteso. Per un ca
 
 Flutter/Dart, organizzazione per funzionalità e livelli, contratti tipizzati e iniezione tramite costruttore. Drift e SQLite archiviano i dati locali in **11 tabelle**, con transazioni, controlli di revisione e integrità delle migrazioni. Le regole di calcolo sono condivise tra gli strumenti; le attività di ricerca e archiviazione hanno cicli di vita separati.
 
-**13.706 test HOST superati, 0 falliti e 17 test facoltativi saltati**, nell’esecuzione globale seriale del **5 novembre 2026**. Le verifiche mirate, l’aggiornamento nell’emulatore e i test storici su dispositivi fisici sono documentati separatamente; questo totale non certifica tutti i dispositivi.
+**Versione locale 1.0.5 · Windows Release.** MegaTeams carica le guide per squadra e lingua. Il lettore ha verificato tutte le 2.784 edizioni. I test di persistenza hanno utilizzato un profilo isolato e due riavvii effettivi. I risultati Android sono documentati separatamente.
 
-Documentazione tecnica in inglese: [Validazione e limiti](docs/VALIDATION.en.md) · [Architettura](docs/ARCHITECTURE.en.md) · [Database](docs/DATABASE.en.md) · [Scelte ingegneristiche](docs/ENGINEERING.en.md) · [Prestazioni storiche](docs/PERFORMANCE.en.md) · [Attività aperte](docs/ROADMAP.en.md).
+Documentazione tecnica in inglese: [Validazione e limiti](docs/VALIDATION.en.md) · [Architettura](docs/ARCHITECTURE.en.md) · [Database](docs/DATABASE.en.md) · [Scelte ingegneristiche](docs/ENGINEERING.en.md) · [Prestazioni per piattaforma](docs/PERFORMANCE.en.md) · [Attività aperte](docs/ROADMAP.en.md).
 
 PokeChampions Core è un progetto amatoriale non ufficiale, senza affiliazione con Nintendo, Creatures, GAME FREAK o The Pokémon Company. I marchi e le risorse Pokémon appartengono ai rispettivi titolari. [Avvisi e attribuzioni — inglese](NOTICE.en.md).

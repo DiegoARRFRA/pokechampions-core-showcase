@@ -1,10 +1,10 @@
 <p align="center"><a href="GALLERY.md">Español</a> · <a href="GALLERY.en.md">English</a> · <a href="GALLERY.fr.md">Français</a> · <a href="GALLERY.de.md">Deutsch</a> · <a href="GALLERY.it.md">Italiano</a> · <a href="GALLERY.pt.md">Português</a> · <a href="GALLERY.ja.md">日本語</a> · <strong>한국어</strong></p>
 
-# PokeChampions Core · 갤러리
+# PokeChampions Core · 갤러리 · 1.0.1
 
-[← 소개](../README.ko.md) · [기능 — 영어](FEATURES.en.md) · [문서 — 영어](README.en.md)
+[← 소개](../README.ko.md) · [기능 — 영어](FEATURES.en.md) · [문서 — 영어](README.en.md) · [로컬 버전 1.0.5의 변경 사항(영어)](PROGRESS.en.md)
 
-버전 **1.0.1**의 **한국어** 화면을 **2026년 11월 14일**에 새로 촬영한 이미지 8장입니다. **HOST**는 해당 버전의 카탈로그와 계산 엔진, 분리된 가상 데이터를 사용해 Windows에서 렌더링한 실제 Flutter 위젯입니다. **Android 에뮬레이터**는 API 36 x86_64의 release 1.0.1/46을 뜻합니다. 각 설명과 매니페스트에 출처를 표시합니다. 실제 스마트폰에서 촬영한 이미지는 아닙니다.
+버전 **1.0.1**의 **한국어** 화면을 **2026년 11월 14일**에 촬영한 이미지 8장입니다. **HOST**는 해당 버전의 카탈로그와 계산 엔진, 분리된 가상 데이터를 사용해 Windows에서 렌더링한 실제 Flutter 위젯입니다. **Android 에뮬레이터**는 API 36 x86_64의 release 1.0.1/46을 뜻합니다. 각 설명과 매니페스트에 출처를 표시합니다. 실제 스마트폰에서 촬영한 이미지는 아닙니다.
 
 8개 언어에서 같은 포켓몬과 설정을 사용합니다. 필요한 경우 시스템 표시줄 자르기, 비율을 유지한 축소, WebP 압축만 적용합니다. 생성된 인터페이스나 이미지 속 텍스트 번역은 없습니다. [테스트 사례 및 한계 — 영어](SCENARIOS.en.md) · [출처 — 영어](../media/README.en.md).
 

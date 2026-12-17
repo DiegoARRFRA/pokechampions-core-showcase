@@ -1,10 +1,10 @@
 <p align="center"><a href="GALLERY.md">Español</a> · <strong>English</strong> · <a href="GALLERY.fr.md">Français</a> · <a href="GALLERY.de.md">Deutsch</a> · <a href="GALLERY.it.md">Italiano</a> · <a href="GALLERY.pt.md">Português</a> · <a href="GALLERY.ja.md">日本語</a> · <a href="GALLERY.ko.md">한국어</a></p>
 
-# PokeChampions Core · Gallery
+# PokeChampions Core · Gallery · 1.0.1
 
-[← Overview](../README.en.md) · [Features](FEATURES.en.md) · [Documentation](README.en.md)
+[← Overview](../README.en.md) · [Features](FEATURES.en.md) · [Documentation](README.en.md) · [Local build 1.0.5 · What changed](PROGRESS.en.md)
 
-Eight new screenshots from **14 November 2026**, with the interface in **English**, from **1.0.1**. **HOST** means real Flutter widgets rendered on Windows with that release's catalogs and engine and isolated synthetic data. **Android emulator** means release 1.0.1/46 on API 36 x86_64. Each caption and the manifest identify its origin; none is a physical-phone screenshot.
+Eight screenshots from **14 November 2026**, with the interface in **English**, from **1.0.1**. **HOST** means real Flutter widgets rendered on Windows with that release's catalogs and engine and isolated synthetic data. **Android emulator** means release 1.0.1/46 on API 36 x86_64. Each caption and the manifest identify its origin; none is a physical-phone screenshot.
 
 The same Pokémon and configurations are used across all eight languages. Processing is limited to system-bar cropping where applicable, proportional downscaling and WebP compression. No generated interfaces or translated pixels. [Cases and limits](SCENARIOS.en.md) · [Provenance](../media/README.en.md).
 

@@ -6,7 +6,28 @@
 
 [← Overview](../README.en.md) · [Documentation index](README.en.md)
 
-PokeChampions Core uses targeted profiling rather than relying only on subjective smoothness. This document describes a **historical emulator startup case**, not a current measurement of every build or device.
+## Windows Release · Local build 1.0.5
+
+Measurements came from an instrumented build during patch review, before the final lineup changes. Median time from startup to Home was **1.85 s**. Individual screens were measured separately.
+
+| Operation | First open | Median on reopening |
+| --- | ---: | ---: |
+| Updates | 26.50 ms | 26.21 ms |
+| Build selector | 67.96 ms | 26.67 ms |
+| Smogon | 26.17 ms | 25.56 ms |
+| Showdown | 26.34 ms | 25.74 ms |
+| Tournaments | 28.16 ms | 26.63 ms |
+| Battle editor | 36.73 ms | 27.22 ms |
+
+Peak resident memory was 245.96 MiB and peak private memory was 1,023.96 MiB. These metrics measure different things. The three measured cycles showed no sustained growth. This was a short Windows sample.
+
+## MegaTeams · On-demand loading
+
+The initial integration produced 256 samples with Mawile A in Singles and Delphox A in Doubles. Median profile reopening times over ten repetitions were **21.68 and 22.62 ms**, respectively. Switching from Spanish to Japanese took **67.28 and 68.28 ms**. The reader logged 50 logical reads and four decompressions. The instrumentation did not count physical disk operations.
+
+Both teams were measured in the same process, with Mawile first. Cache state and order affect first opens. In a separate check after the nature and SP changes, median time to switch back to Spanish increased by 5.86–6.74 ms. Both observations are retained with their context.
+
+The following study covers a different platform and date.
 
 ## Android startup case
 

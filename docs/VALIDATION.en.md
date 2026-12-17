@@ -4,11 +4,32 @@
 
 [← Overview](../README.en.md) · [Technical overview](TECHNICAL_OVERVIEW.en.md) · [Documentation](README.en.md)
 
-Documentation reviewed **14 November 2026**; each campaign retains its original date. Each result belongs to its version, platform and execution mode; focused campaigns are not added to a global suite, and HOST results are not extrapolated to physical Android. Full records remain private.
+**Documentation review, 17 December 2026.** Each campaign retains its version and environment. Focused tests may overlap, so figures from separate runs are reported independently.
+
+## 1.0.5+59 · Local integration
+
+| Check | Observed result |
+| --- | --- |
+| Final catalogue | The reader recovered 348 IDs in each of eight languages. Across languages this gives 2,784 guides, 16,704 profiles and 66,816 move explanations. |
+| Meaning | The first combined review examined 464 passages directly, resolving 45 Spanish issues and synchronising one Japanese passage. Subsequent team changes received a separate review. |
+| Interface in eight languages | Checks covered 23,280 UI messages in total and 1,293 glossary entries per language. Reviewing 111 keys per language led to 33 corrections. |
+| Presentation | 19 test captures covering both themes, narrow windows and text scaling up to 130%. The public gallery retains the earlier images. |
+| Windows Release persistence | Three sessions with two actual process restarts using one synthetic profile. The read status, a note and a personal copy were recovered. |
+| Flutter tests | 165 distinct tests passed during patch review. After team changes, the final check passed 20 focused tests. Targeted Dart analysis was clean. |
+
+### Three checks with observable outcomes
+
+1. **Battle notes.** Save a Modest Venusaur with 12 SP in HP and 20 in Special Attack. After restarting and loading the note, Special Attack again read 154 with that configuration.
+2. **Language and identity.** Switch languages with a profile open and let an older request finish out of order. Testing caught a mismatch between the UI and glossary, which was fixed. The final review included both Curly Form Tatsugiri variants and Japanese text.
+3. **Selection and copying.** Tests loaded Doubles Charizard X B into Lead Trainer and Battle and checked independent persistence of a personal copy. They also confirmed that base Abomasnow showed the correct icon when holding Abomasite.
+
+Structural checks covered every edition. Visual and semantic review used samples. The general audit retained warnings about canonical data, inventories and historical categories. Specific message, terminology and screen checks passed. Windows tests do not establish how this build performs on an Android phone.
+
+[Product tour](PROGRESS.en.md) · [Windows measurements](PERFORMANCE.en.md)
 
 ## Multilingual review, 14 November
 
-[Cases and full matrix](SCENARIOS.en.md). Eight languages including pt-PT, 64 current screenshots (24 Android and 40 HOST), 16 extra visual variants, 88 interaction/storage passes across eight separate runs and 10 focused text-fix regressions. App fixes remain proposed for review, without a new app release. Analysis of lib/test passed after completing the review checkout dependencies; earlier attempts remain archived. These figures are not added to the 5 November global suite.
+[Cases and full matrix](SCENARIOS.en.md). Eight languages including pt-PT, 64 screenshots of 1.0.1 (24 Android and 40 HOST), 16 extra visual variants, 88 interaction/storage passes across eight separate runs and 10 focused text-fix regressions. Both fixes were under review at the time of this campaign. Analysis of lib/test passed after completing the review checkout dependencies; earlier attempts remain archived. These figures are not added to the 5 November global suite.
 
 Focused shared regression run on the published revision: **207 passes, 0 failures, exit 0; 8 min 36 s**, 12 files. Covers independent Versus audits, 1HITKO minimum/lifecycle contracts, Battle destinations/selectors, notes, filters, turn entry, Openings, History SQLite and EV Lab/Master clarity. Not a global suite or an eight-language repetition of every case. Proposed wording fixes do not change formulas.
 
@@ -42,7 +63,7 @@ The last three campaigns already appeared in the September showcase. Their exact
 
 ## Outstanding checks
 
-Physical testing of the current release, prolonged audio with focus changes/calls/Bluetooth, execution with 16 KiB pages and investigation of the incompatible historical store. No recent startup or write benchmark exists here for 1.0.1; the [performance study](PERFORMANCE.en.md) is historical and emulator-based.
+Physical Android testing of the final build falls outside this campaign. Long audio sessions, 16 KiB pages and the incompatible historical store retain their earlier review status. The [performance study](PERFORMANCE.en.md) separates the Android emulator from Windows Release.
 
 Play Console has not been inspected: the effective track, tester access, used codes and registered upload certificate need evidence there. This concerns delivery details; the public listing was independently checked on 2026-11-14 as recorded below.
 

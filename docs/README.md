@@ -6,7 +6,7 @@
 
 [← Portada](../README.md)
 
-Portfolio actualizado el 14 de noviembre de 2026. Las capturas y los casos multilingües se renovaron el 14 de noviembre para 1.0.1/46; los resultados técnicos históricos conservan sus fechas. Funciones explica el alcance del producto; Galería distingue capturas actuales de emulador/HOST y vídeos históricos; Validación recoge evidencia fechada y límites.
+**17 de diciembre de 2026** · [De la primera versión pública a MegaTeams](PROGRESS.md). Empieza por el recorrido de Delphox para ver cómo se usa una guía. Para la parte técnica consulta la [carga bajo demanda](ENGINEERING.md) y las [pruebas de Windows](VALIDATION.md). Las capturas y la matriz multilingüe corresponden a 1.0.1/46.
 
 ## Idiomas del portfolio
 
@@ -27,6 +27,7 @@ La presentación y la galería están traducidas a los ocho idiomas de la aplica
 
 | Documento | Español | English | Contenido |
 | --- | --- | --- | --- |
+| Evolución | [ES](PROGRESS.md) | [EN](PROGRESS.en.md) | MegaTeams y cambios desde 1.0.1 hasta la versión local 1.0.5. |
 | Presentación | [ES](../README.md) | [EN](../README.en.md) | Aplicación, tecnologías y autor. |
 | Funcionalidades | [ES](FEATURES.md) | [EN](FEATURES.en.md) | Herramientas de preparación, análisis y registro. |
 | Galería | [ES](GALLERY.md) | [EN](GALLERY.en.md) | Capturas y vídeos por funcionalidad. |
@@ -43,13 +44,13 @@ La presentación y la galería están traducidas a los ocho idiomas de la aplica
 
 ## Calidad
 
-[Revisión multilingüe y matriz reproducible](SCENARIOS.md): 64 imágenes nuevas, modalidad de cada evidencia, incidencias y límites.
+[Revisión multilingüe y matriz reproducible](SCENARIOS.md): 64 imágenes de 1.0.1, modalidad de cada evidencia, incidencias y límites.
 
 
 | Documento | Español | English | Contenido |
 | --- | --- | --- | --- |
 | Validación y QA | [ES](VALIDATION.md) | [EN](VALIDATION.en.md) | Resultados de pruebas y cobertura por campaña. |
-| Rendimiento | [ES](PERFORMANCE.md) | [EN](PERFORMANCE.en.md) | Perfilado del arranque y mediciones en emulador. |
+| Rendimiento | [ES](PERFORMANCE.md) | [EN](PERFORMANCE.en.md) | Windows Release y perfilado histórico en emulador Android. |
 | Datos y exactitud | [ES](DATA_AND_ACCURACY.md) | [EN](DATA_AND_ACCURACY.en.md) | Fuentes, regulación y preparación de catálogos. |
 
 ## Repositorio

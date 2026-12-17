@@ -6,7 +6,28 @@
 
 [← Portada](../README.md) · [Índice de documentación](README.md)
 
-PokeChampions Core utiliza perfilado focal en lugar de basarse únicamente en sensaciones de mayor fluidez. Este documento describe un **caso histórico de arranque en emulador**, no una medición actual de todas las builds o dispositivos.
+## Windows Release · 1.0.5 local
+
+Medición de la versión instrumentada durante la revisión del parche, antes de los últimos ajustes de composición. La mediana desde el arranque hasta Inicio fue de **1,85 s**. Las aperturas se midieron por separado.
+
+| Operación | Primera apertura | Mediana de reaperturas |
+| --- | ---: | ---: |
+| Actualizaciones | 26,50 ms | 26,21 ms |
+| Selector de builds | 67,96 ms | 26,67 ms |
+| Smogon | 26,17 ms | 25,56 ms |
+| Showdown | 26,34 ms | 25,74 ms |
+| Torneos | 28,16 ms | 26,63 ms |
+| Editor de Batalla | 36,73 ms | 27,22 ms |
+
+El proceso alcanzó 245,96 MiB de memoria residente y 1.023,96 MiB de memoria privada. Son métricas distintas. En las tres vueltas medidas no se observó crecimiento sostenido. La muestra es corta y corresponde a Windows.
+
+## MegaTeams · Carga bajo demanda
+
+En la integración inicial se tomaron 256 muestras con Mawile A de Individual y Delphox A de Dobles. Para reabrir la ficha, las medianas de diez repeticiones fueron **21,68 y 22,62 ms**, respectivamente. Al cambiar de español a japonés fueron **67,28 y 68,28 ms**. Hubo 50 lecturas lógicas y cuatro descompresiones. La instrumentación no contaba accesos físicos al disco.
+
+Las dos propuestas se midieron en el mismo proceso, primero Mawile. Las cachés y el orden influyen en las primeras aperturas. En otra comprobación, tras ajustar naturalezas y SP, el regreso al español tardó entre 5,86 y 6,74 ms más en la mediana. Se conservan ambas observaciones con su contexto.
+
+Los datos siguientes corresponden a otra plataforma y otra fecha.
 
 ## Caso de arranque Android
 

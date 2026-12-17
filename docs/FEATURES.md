@@ -4,7 +4,19 @@
 
 [← Portada](../README.md) · [Galería](GALLERY.md) · [Índice](README.md)
 
-Estado contrastado el **5 de noviembre de 2026**, sobre **1.0.1 (código Android interno 46)**. Los nombres de las herramientas siguen la interfaz española; SP es el sistema de puntos de estadísticas que muestra la aplicación.
+**Guía de uso · 1.0.5 local.** Consulta la [evolución por versión](PROGRESS.md) para situar las funciones respecto a las capturas de 1.0.1. SP son los puntos que se reparten entre las estadísticas.
+
+## MegaTeams
+
+En **Mis equipos → MegaTeams** elige Individual o Dobles y busca la Mega objetivo. Puedes comparar las dos estrategias de cada pareja A/B, consultar el sexteto, desplegar la guía y abrir las seis fichas. La búsqueda distingue las rutas X, Y y Z cuando existen. Cada ficha explica cómo usar sus cuatro movimientos en ese equipo.
+
+| Punto de acceso | Propuestas M-D | Uso |
+| --- | ---: | --- |
+| Mis equipos | 348 | Consultar la propuesta y guardar una copia editable. |
+| Batalla y Entradas | 176 | Precargar equipos de Dobles y elegir integrantes. |
+| Versus y 1HITKO | 348 | Elegir un integrante para el cálculo. |
+
+Al cambiar de idioma con una ficha abierta se conservan el equipo, la variante y el integrante. Los equipos personales se mantienen al actualizar el catálogo.
 
 ## Batalla
 
@@ -13,6 +25,8 @@ Prepara un escenario de dobles con hasta dos integrantes por lado y analiza velo
 Carga integrantes desde equipos propios, equipos de torneos o notas. La selección admite uno o dos miembros: una posición elegida tiene prioridad, la única libre se usa directamente y, cuando hay alternativas o sustituciones, se elige el destino. No se reemplaza el resto del equipo por cargar una configuración.
 
 SP y naturaleza pueden ajustarse temporalmente para comparar escenarios sin reescribir la fuente guardada.
+
+En **Modificar características**, elige **Guardar en notas** para crear una nota o indicar cuál quieres actualizar. **Cargar desde notas** pide confirmación si se va a sustituir un borrador modificado. **Aplicar temporalmente** conserva la posición, los PS actuales y el clima manual. Cancelar deja el escenario como estaba.
 
 ## Versus
 
@@ -38,9 +52,13 @@ Crea equipos, configura sus integrantes y guarda habilidad, objeto, naturaleza, 
 
 La biblioteca de equipos permite filtrar por regulación, torneo y fecha, seleccionar varios torneos y ordenar resultados. La regulación pertenece al evento histórico: no se cambia una competición antigua a la regulación más reciente por su fecha de consulta. Si no está confirmada, se indica como desconocida.
 
-El catálogo empaquetado del **4 de noviembre de 2026 contiene 730 equipos de 19 torneos**. La selección usa los **puestos 1–32 por evento y categoría oficial**, no los primeros 32 registros del archivo ni 32 para todo el torneo. Los rangos publicados se admiten cuando su extremo superior no supera 32; no se completan posiciones ni datos ausentes por inferencia.
+La edición local incluye **343 equipos de 33 torneos**. Consulta los [criterios de selección y datos ausentes](DATA_AND_ACCURACY.md) de M-B, M-C y M-D.
 
-Los builds de **Smogon Strategies** y los equipos de torneos conservan su procedencia. Son instantáneas incluidas con la aplicación, no una consulta ni sincronización automática con Smogon, Victory Road o los organizadores. [Datos y exactitud](DATA_AND_ACCURACY.md).
+En **Incorporar builds** elige Smogon o Showdown. Ambas tarjetas comparten el icono de Builds recomendadas. El selector respeta el Pokémon y su forma, incluso cuando una búsqueda anterior tarda en responder. Si no encuentra una configuración compatible, muestra la lista vacía. Puedes buscar por nombre, ordenar en ambos sentidos y filtrar por Individual o Dobles. El icono de información explica por qué un formato sin confirmar aparece en ambos filtros.
+
+## Novedades
+
+En **Actualizaciones** hay siete páginas. Pasarlas todas deja el aviso pendiente. Solo **Marcar como leído** retira el indicador, también después de reiniciar o cambiar de idioma. El pulso se pausa al salir de Inicio o pasar a segundo plano y se desactiva con movimiento reducido. La pestaña Información conserva el calendario, la regulación y el enlace a Google Play.
 
 ## Notas Pokémon
 
